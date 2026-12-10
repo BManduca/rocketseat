@@ -78,8 +78,22 @@
 
 ## Resumo
 
-- feature Toggle é uma ferramenta estratégica, não so técnica.
+- [Feature Toggle](#feature-toggle) é uma ferramenta estratégica, não só técnica.
 - Permite entregas frequentes, seguras e alinhadas com o negócio.
 - Reduz o risco, aumenta a confiança e melhora o fluxo de valor.
 - Para Tech Leads, é essencial entender quando e como usar.
 - O verdadeiro poder está na capacidade de liberar valor sem medo.
+
+---
+
+## Glossário
+
+### Feature Toggle
+
+**Engenharia de Software (Feature Toggle / Feature Flag)**
+
+É uma técnica de programação que envolve trechos de código em uma condição (`if`/`else`) controlada por uma configuração externa. Isso permite ativar, desativar ou testar funcionalidades em produção sem precisar fazer um novo deploy de código.
+
+- **Lançamento gradual (Canary Release):** libera um recurso novo apenas para 5% dos usuários ou para a equipe interna.
+- **Kill Switch:** desativa imediatamente uma funcionalidade que apresentou falha em produção.
+- **Testes A/B:** exibe versões diferentes de um fluxo para grupos distintos de usuários.
