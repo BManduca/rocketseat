@@ -33,7 +33,7 @@
 - Fazer deploys sem visibilidade de impacto.
 - Usar blue-green sem preparar banco de dados.
   - banco de dados é uma fase crítica aqui.
-- Tentar rollout do canário sem controle de sessão ou estado.
+- Tentar rollout do canary sem controle de sessão ou estado.
   - Coisas que precisam se controladas sempre do lado da aplicação.
   - Não adianta a infraestrutura prover esse tipo de solução, se a aplicação não ta preparada para rodar dessa maneira.
 - Ignorar o alinhamento entre time de negócio e tech.
